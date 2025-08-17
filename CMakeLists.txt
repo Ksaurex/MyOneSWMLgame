@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.28)
-project(CMakeSFMLProject LANGUAGES CXX)
+project(MyOneSFMLgame)
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 
@@ -12,6 +12,6 @@ FetchContent_Declare(SFML
     SYSTEM)
 FetchContent_MakeAvailable(SFML)
 
-add_executable(main src/main.cpp)
-target_compile_features(main PRIVATE cxx_std_17)
-target_link_libraries(main PRIVATE SFML::Graphics)
+add_executable(MyOneSFMLgame src/main.cpp)  # Или main.cpp, если файл в корне
+target_compile_features(MyOneSFMLgame PRIVATE cxx_std_17)
+target_link_libraries(MyOneSFMLgame PRIVATE SFML::Graphics)

@@ -1,15 +1,26 @@
 #include <SFML/Graphics.hpp>
+#include <SFML/Window.hpp>
+
+using namespace sf;
+using namespace std;
 
 int main()
 {
-    auto window = sf::RenderWindow(sf::VideoMode({1920u, 1080u}), "CMake SFML Project");
+    auto window = RenderWindow(VideoMode({1920u, 1080u}), "My One Game");
     window.setFramerateLimit(144);
+
+    Image icon;
+    if (!icon.loadFromFile("images/icon.png"))
+    {
+        return 1;
+    }
+
 
     while (window.isOpen())
     {
-        while (const std::optional event = window.pollEvent())
+        while (const optional event = window.pollEvent())
         {
-            if (event->is<sf::Event::Closed>())
+            if (event->is<Event::Closed>())
             {
                 window.close();
             }

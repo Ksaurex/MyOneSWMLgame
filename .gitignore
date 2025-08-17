@@ -1,6 +1,12 @@
-build
-out
-.cache
-.idea
-.vs
-.vscode
+# Автоматически генерируемые файлы сборки
+build/
+bin/
+Debug/
+Release/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Системные файлы
+.DS_Store
+Thumbs.db
